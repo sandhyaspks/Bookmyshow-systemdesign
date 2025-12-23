@@ -1,0 +1,14 @@
+# Node.js
+node_modules/
+.env
+
+# React build
+BookmyShow/build/
+BookmyShow/node_modules/
+
+# Backend
+seat-booking/node_modules/
+seat-booking/dist/
+
+# VSCode
+.vscode/
