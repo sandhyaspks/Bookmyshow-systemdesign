@@ -1,7 +1,7 @@
 const { Sequelize } = require('sequelize');
 const redis = require('redis');
 
-const sequelize = new Sequelize('demo', 'root', 'Sandhyapkspks2005#', {
+const sequelize = new Sequelize('demo', 'root', 'password', {
   host: 'localhost',
   dialect: 'mysql',
   logging: false
